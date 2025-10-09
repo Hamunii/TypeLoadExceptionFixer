@@ -22,6 +22,7 @@ obj/
 !/.csharpierignore
 !/.editorconfig
 !/.gitignore
+!/CHANGELOG.md
 !/Config.Build.user.props.template
 !/CONTRIBUTING.md
 !/Directory.Build.props

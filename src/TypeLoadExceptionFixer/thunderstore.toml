@@ -22,10 +22,6 @@ outdir = "../../artifacts/thunderstore/"
 
 [[build.copy]]
 source = "../../artifacts/bin/TypeLoadExceptionFixer/release/com.github.Hamunii.TypeLoadExceptionFixer.dll"
-target = "plugins/"
-
-[[build.copy]]
-source = "../../artifacts/bin/TypeLoadExceptionFixer.Patcher/release/com.github.Hamunii.TypeLoadExceptionFixer.Patcher.dll"
 target = "patchers/"
 
 [[build.copy]]

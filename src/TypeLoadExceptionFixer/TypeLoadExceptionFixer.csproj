@@ -7,17 +7,13 @@
     <Version>$(TypeLoadExceptionFixerVersion)</Version>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="../TypeLoadExceptionFixer.Patcher/TypeLoadExceptionFixer.Patcher.csproj" />
-  </ItemGroup>
-
   <Target Name="DeployFiles" AfterTargets="Build">
     <Message Text="Deploy → $(LethalCompanyPluginsDir)$(AssemblyName).dll" Importance="High" />
     <Error
       Text="Plugins directory '$([MSBuild]::NormalizeDirectory($(LethalCompanyPluginsDir)))' doesn't exist! Configure LethalCompanyPluginsDir to point to a valid path in the Config.Build.user.props file."
       Condition="!Exists('$(LethalCompanyPluginsDir)')"
     />
-    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(LethalCompanyPluginsDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(LethalCompanyPluginsDir)../patchers/" />
   </Target>
 
 </Project>
