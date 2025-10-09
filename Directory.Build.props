@@ -26,7 +26,7 @@
     <LethalCompanyGameRootDir Condition="$(LethalCompanyGameRootDir) == ''">$(PathBeforeSteam)Steam/steamapps/common/Lethal Company/</LethalCompanyGameRootDir>
     <LethalCompanyPluginsDir Condition="$(LethalCompanyPluginsDir) == ''">$(LethalCompanyGameRootDir)/BepInEx/plugins/</LethalCompanyPluginsDir>
     <ManagedDir>$(LethalCompanyGameRootDir)/Lethal Company_Data/Managed/</ManagedDir>
-    <TypeLoadExceptionFixerVersion>1.0.1</TypeLoadExceptionFixerVersion>
+    <TypeLoadExceptionFixerVersion>1.0.3</TypeLoadExceptionFixerVersion>
   </PropertyGroup>
 
 </Project>

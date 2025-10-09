@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.2] - 2025-10-9
+
+### Added
+
+- `Assembly.GetTypes` hook was added back because it probably fixes more issues than it creates
+
 ## [1.0.1] - 2025-10-9
 
 ### Fixed
