@@ -15,7 +15,7 @@
     <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.3" PrivateAssets="all" />
     <PackageReference Include="Hamunii.BepInEx.AutoPlugin" Version="2.0.*" PrivateAssets="all" />
     <!-- <PackageReference Include="MonoDetour.HookGen" Version="0.6.18" PrivateAssets="all" /> -->
-    <PackageReference Include="MonoDetour" Version="0.6.*" />
+    <PackageReference Include="MonoDetour" Version="0.7.0" />
   </ItemGroup>
 
   <!-- NuGet fallback stripped game references -->

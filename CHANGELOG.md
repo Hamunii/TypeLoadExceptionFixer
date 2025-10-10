@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.4] - 2025-10-10
+
+### Changed
+
+- Removed redundant code
+
+## [1.0.3] - 2025-10-09
+
+### Changed
+
+- Updated readme
+
 ## [1.0.2] - 2025-10-9
 
 ### Added
@@ -21,4 +33,4 @@
 
 ### Added
 
-- Everything.
+- Everything
